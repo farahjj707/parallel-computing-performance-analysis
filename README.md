@@ -67,3 +67,11 @@ Compile on Linux or WSL:
 Developed as part of the Operating Systems course to investigate parallel computing, process management, thread management, and performance optimization.
 
 The experimental results are hardware- and workload-dependent.
+
+## Benchmark visualization
+
+![Recorded parallel computing speedup](docs/performance.svg)
+
+## Automated verification
+
+On Linux or WSL, run `python3 -m unittest discover -s tests -v` with GCC installed. Tests compile and execute all four programs, check zero mismatches for all parallel methods, and compare the five displayed results against the independent serial executable. The GitHub Actions workflow also collects new benchmark output as an artifact. Speedup varies with worker count, hardware and load.
